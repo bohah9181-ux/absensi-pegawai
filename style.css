@@ -1,0 +1,9 @@
+body{margin:0;font-family:Arial;display:flex}
+#sidebar{width:220px;background:#222;color:#fff;height:100vh;padding:20px;}
+#sidebar ul{list-style:none;padding:0}
+#sidebar li{padding:10px;cursor:pointer;border-radius:6px;}
+#sidebar li:hover{background:#444}
+#content{flex:1;padding:20px;background:#f4f4f4;height:100vh;overflow:auto}
+.page input,button{display:block;margin:8px 0;padding:10px}
+table{width:100%;border-collapse:collapse;margin-top:15px;background:white}
+td,th{border:1px solid #ccc;padding:8px}

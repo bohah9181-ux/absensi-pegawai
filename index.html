@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Absensi & Pendapatan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sidebar">
+  <h2>ABSENSI</h2>
+  <ul>
+    <li onclick="showPage('input')">Input Data</li>
+    <li onclick="showPage('rekap')">Rekap</li>
+    <li onclick="showPage('pengaturan')">Pengaturan</li>
+  </ul>
+</div>
+
+<div id="content">
+  <h1>Dashboard Absensi Pegawai</h1>
+
+  <section id="input" class="page">
+    <h2>Input Data Pegawai</h2>
+    <input id="nama" placeholder="Nama Pegawai">
+    <input id="tanggal" type="date">
+    <input id="hadir" type="number" placeholder="Kehadiran">
+    <input id="gaji" type="number" placeholder="Pendapatan">
+    <button onclick="tambahData()">Tambah</button>
+    <div id="tabelInput"></div>
+  </section>
+
+  <section id="rekap" class="page" style="display:none">
+    <h2>Rekap Otomatis 2 Mingguan</h2>
+    <div id="rekapAuto"></div>
+
+    <h2>Rekap per Pegawai</h2>
+    <div id="rekapPegawai"></div>
+  </section>
+
+  <section id="pengaturan" class="page" style="display:none">
+    <h2>Pengaturan Data</h2>
+    <div id="pengaturanList"></div>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
